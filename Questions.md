@@ -1,3 +1,6 @@
+# Short Answers
+Address the following questions on your own github Wiki page.
+
 1. What are some of the different names used to describe UAVs/UAS?
 2. What are the different types and sizes of UAVs/UAS described in the lecture?
 3. What are some of the key topics covered on the FAA drone certification test?
