@@ -16,7 +16,7 @@ This is a list
 
 ![download](https://user-images.githubusercontent.com/5742488/211377918-02c7f062-6a3f-420f-8022-fba4e71f8321.jpg)
 
-{
+```python
 num = 8 
 
 # To take the input from the user
@@ -24,4 +24,4 @@ num = 8
 
 num_sqrt = num ** 0.5
 print('The square root of %0.3f is %0.3f'%(num ,num_sqrt))
-}
+```
